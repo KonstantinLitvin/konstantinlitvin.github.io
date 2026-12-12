@@ -30,12 +30,12 @@
 }
 
 html {
-    font-size: 8.5pt;
+    font-size: 9pt;
 }
 
 body {
     background: none;
-    line-height: 1.34;
+    line-height: 1.38;
 }
 
 /* Web-only chrome. Inline SVG icons stay visible for scannable PDF contacts. */
@@ -85,7 +85,7 @@ a {
 
 .sidebar-section,
 .main-section {
-    margin-bottom: 0.65rem;
+    margin-bottom: 0.78rem;
 }
 
 .section-title {
@@ -170,12 +170,17 @@ a {
 /* ---- Entries ---- */
 
 .entry + .entry {
-    margin-top: 0.55rem;
+    margin-top: 0.7rem;
 }
 
 .entry-title {
-    font-size: var(--step-0);
+    font-size: 1.12rem;
+    font-weight: 700;
     bookmark-level: 2;
+}
+
+.entry-meta {
+    font-size: 0.95rem;
 }
 
 .description {
@@ -196,11 +201,12 @@ a {
 }
 
 .subentry + .subentry {
-    margin-top: 0.3rem;
+    margin-top: 0.38rem;
 }
 
 .subentry-title {
-    font-size: 0.95rem;
+    font-size: 0.96rem;
+    font-weight: 500;
     bookmark-level: none;
 }
 
@@ -211,6 +217,7 @@ h2, h3, h4,
     break-after: avoid;
 }
 
+.entry:not(:has(.subentries)),
 .subentry,
 .skill-group,
 .contact-list {
