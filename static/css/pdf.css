@@ -1,37 +1,51 @@
 /* static/css/pdf.css
  * Paged layout used by WeasyPrint (src/convert.py) and by browser printing
- * (linked with media="print" in layout.html). Single column, ATS-friendly.
+ * (linked with media="print" in layout.html). Single column, ATS-friendly,
+ * tuned to fit cleanly on 2 balanced A4 pages.
  */
 
 @page {
     size: A4;
-    margin: 14mm 16mm;
+    margin: 10mm 13mm 12mm;
+
+    @bottom-left {
+        content: string(doc-name) " — " string(doc-title);
+        font-family: var(--font-sans);
+        font-size: 7.5pt;
+        color: #566070;
+    }
 
     @bottom-right {
         content: counter(page) " / " counter(pages);
         font-family: var(--font-sans);
-        font-size: 8pt;
+        font-size: 7.5pt;
         color: #566070;
     }
 }
 
+@page :first {
+    @bottom-left {
+        content: none;
+    }
+}
+
 html {
-    font-size: 9.5pt;
+    font-size: 8.5pt;
 }
 
 body {
     background: none;
-    line-height: 1.4;
+    line-height: 1.34;
 }
 
-/* Web-only chrome. Icons are dropped so browser print matches WeasyPrint (no icon font). */
-.site-nav,
-.icon {
+/* Web-only chrome. Inline SVG icons stay visible for scannable PDF contacts. */
+.site-nav {
     display: none;
 }
 
 a {
-    color: var(--color-text);
+    color: var(--color-accent);
+    text-decoration: none;
 }
 
 .page,
@@ -50,42 +64,68 @@ a {
 /* ---- Header block (sidebar content on top) ---- */
 
 .identity {
-    margin-bottom: var(--space-3);
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.2rem 0.75rem;
+    margin-bottom: var(--space-2);
+}
+
+.name {
+    font-size: 1.75rem;
+    string-set: doc-name content();
+    bookmark-level: none;
+}
+
+.headline {
+    margin-top: 0;
+    font-size: 1.1rem;
+    string-set: doc-title content();
 }
 
 .sidebar-section,
 .main-section {
-    margin-bottom: var(--space-4);
+    margin-bottom: 0.65rem;
 }
 
 .section-title {
-    margin-bottom: var(--space-2);
+    margin-bottom: 0.35rem;
+    padding-bottom: 0.15rem;
+    border-bottom-width: 1.5px;
+    bookmark-level: 1;
 }
 
-/* Contacts: one wrapping line; separators trail each item so no line starts with one. */
+/* Contacts: clean wrapped flex items with inline SVG icons and no trailing middots. */
 .contact-list {
-    display: block;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 0.9rem;
 }
 
 .contact-list li {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
     margin: 0;
+    white-space: nowrap;
+    overflow-wrap: normal;
 }
 
-.contact-list li:not(:last-child)::after {
-    content: "·";
-    margin: 0 var(--space-2);
-    color: var(--color-muted);
+.contact-list .icon {
+    width: 0.95em;
+    height: 0.95em;
+    transform: none;
 }
 
 /* Skills and tags as plain comma-separated text: compact and parseable by ATS. */
 .skill-group + .skill-group {
-    margin-top: var(--space-1);
+    margin-top: 0.15rem;
 }
 
 .skill-group-title {
     display: inline;
     font-weight: 700;
+    bookmark-level: none;
 }
 
 .skill-group-title::after {
@@ -98,8 +138,9 @@ a {
 
 .tags {
     display: block;
-    margin-top: var(--space-1);
+    margin-top: 0.15rem;
     color: var(--color-muted);
+    font-size: 0.92em;
 }
 
 .tag {
@@ -129,19 +170,38 @@ a {
 /* ---- Entries ---- */
 
 .entry + .entry {
-    margin-top: var(--space-4);
+    margin-top: 0.55rem;
 }
 
 .entry-title {
     font-size: var(--step-0);
+    bookmark-level: 2;
+}
+
+.description {
+    margin-top: 0.2rem;
+}
+
+.description p + p {
+    margin-top: 0.2rem;
 }
 
 .subentries {
-    margin-top: var(--space-2);
+    margin-top: 0.3rem;
+}
+
+.subentry {
+    padding-left: 0.65rem;
+    border-left: 1.5px solid var(--color-border);
 }
 
 .subentry + .subentry {
-    margin-top: var(--space-2);
+    margin-top: 0.3rem;
+}
+
+.subentry-title {
+    font-size: 0.95rem;
+    bookmark-level: none;
 }
 
 /* ---- Page-break control ---- */
