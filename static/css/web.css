@@ -55,7 +55,15 @@ a:hover {
 }
 
 .site-nav .nav-pdf {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
     margin-left: var(--space-2);
+}
+
+.site-nav .nav-pdf .icon {
+    color: currentColor;
+    transform: none;
 }
 
 /* ---- Resume card ---- */

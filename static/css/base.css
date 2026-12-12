@@ -3,6 +3,30 @@
  * and the PDF / print output (pdf.css). Keep layout out of this file.
  */
 
+@font-face {
+    font-family: "Roboto";
+    src: url("../fonts/Roboto-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../fonts/Roboto-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../fonts/Roboto-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     /* Typography */
     --font-sans: "Roboto", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
@@ -112,9 +136,12 @@ a {
 }
 
 .icon {
-    width: 1.1em;
-    text-align: center;
+    width: 1.05em;
+    height: 1.05em;
+    flex: none;
+    fill: currentColor;
     color: var(--color-muted);
+    transform: translateY(0.15em);
 }
 
 /* ---- Skills ---- */
