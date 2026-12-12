@@ -1,0 +1,164 @@
+/* static/css/pdf.css
+ * Paged layout used by WeasyPrint (src/convert.py) and by browser printing
+ * (linked with media="print" in layout.html). Single column, ATS-friendly.
+ */
+
+@page {
+    size: A4;
+    margin: 14mm 16mm;
+
+    @bottom-right {
+        content: counter(page) " / " counter(pages);
+        font-family: var(--font-sans);
+        font-size: 8pt;
+        color: #566070;
+    }
+}
+
+html {
+    font-size: 9.5pt;
+}
+
+body {
+    background: none;
+    line-height: 1.4;
+}
+
+/* Web-only chrome. Icons are dropped so browser print matches WeasyPrint (no icon font). */
+.site-nav,
+.icon {
+    display: none;
+}
+
+a {
+    color: var(--color-text);
+}
+
+.page,
+.resume,
+.sidebar,
+.main {
+    display: block;
+    margin: 0;
+    padding: 0;
+    max-width: none;
+    background: none;
+    border: 0;
+    box-shadow: none;
+}
+
+/* ---- Header block (sidebar content on top) ---- */
+
+.identity {
+    margin-bottom: var(--space-3);
+}
+
+.sidebar-section,
+.main-section {
+    margin-bottom: var(--space-4);
+}
+
+.section-title {
+    margin-bottom: var(--space-2);
+}
+
+/* Contacts: one wrapping line; separators trail each item so no line starts with one. */
+.contact-list {
+    display: block;
+}
+
+.contact-list li {
+    display: inline-block;
+    margin: 0;
+}
+
+.contact-list li:not(:last-child)::after {
+    content: "·";
+    margin: 0 var(--space-2);
+    color: var(--color-muted);
+}
+
+/* Skills and tags as plain comma-separated text: compact and parseable by ATS. */
+.skill-group + .skill-group {
+    margin-top: var(--space-1);
+}
+
+.skill-group-title {
+    display: inline;
+    font-weight: 700;
+}
+
+.skill-group-title::after {
+    content: ": ";
+}
+
+.skill-group .tags {
+    display: inline;
+}
+
+.tags {
+    display: block;
+    margin-top: var(--space-1);
+    color: var(--color-muted);
+}
+
+.tag {
+    display: inline;
+    padding: 0;
+    background: none;
+    color: inherit;
+    font-size: inherit;
+}
+
+.tag:not(:last-child)::after {
+    content: ", ";
+}
+
+.skill-group .tag {
+    color: var(--color-text);
+}
+
+.plain-list li {
+    display: inline;
+}
+
+.plain-list li:not(:last-child)::after {
+    content: ", ";
+}
+
+/* ---- Entries ---- */
+
+.entry + .entry {
+    margin-top: var(--space-4);
+}
+
+.entry-title {
+    font-size: var(--step-0);
+}
+
+.subentries {
+    margin-top: var(--space-2);
+}
+
+.subentry + .subentry {
+    margin-top: var(--space-2);
+}
+
+/* ---- Page-break control ---- */
+
+h2, h3, h4,
+.entry-header {
+    break-after: avoid;
+}
+
+.subentry,
+.skill-group,
+.contact-list {
+    break-inside: avoid;
+}
+
+p,
+li {
+    orphans: 2;
+    widows: 2;
+}

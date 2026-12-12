@@ -3,301 +3,278 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Константин Литвин - Python Разработчик</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <link rel="stylesheet" href="static/style.css">
-    <link rel="stylesheet" media="print" href="static/print.css">
-    <link rel="stylesheet" media="print" href="static/pdf_style.css">
+    <title>Константин Литвин – Python Разработчик</title>
+    <meta name="description" content="Константин Литвин – Python Разработчик">
+    <meta property="og:title" content="Константин Литвин – Python Разработчик">
+    <meta property="og:type" content="profile">
+    <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="static/css/base.css">
+    <link rel="stylesheet" href="static/css/web.css" media="screen">
+    
+    <link rel="stylesheet" href="static/css/pdf.css" media="print">
 </head>
 <body>
-    <div class="language-switcher">
+    <div class="page">
+        <nav class="site-nav" aria-label="Язык">
+            
+            <a href="resume_en.html" hreflang="en">EN</a>
+            
+            <a href="resume_ru.html" hreflang="ru" aria-current="page">RU</a>
+            
+            <a class="nav-pdf" href="static/resume_ru.pdf" target="_blank" rel="noopener">
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF-версия
+            </a>
+        </nav>
         
-        <a href="resume_en.html" class="">EN</a> |
-        <a href="resume_ru.html" class="active">RU</a>
-        <a href="static/resume_ru.pdf" class="pdf-button" target="_blank">View PDF</a>
-        
-    </div>
-    <div class="container">
-        <div class="row">
-            <aside class="col-md-4 sidebar">
-                <h1>Константин Литвин</h1>
-                <h2>Python Разработчик</h2>
-                <hr>
-                <h3>Контакты</h3>
-                <ul>
-                    <li><i class="fas fa-envelope"></i> <a href="mailto:konstantinlitvin@pm.me">konstantinlitvin@pm.me</a></li>
-                    <li><i class="fas fa-phone"></i> (+7) 911-150-0475</li>
-                    <li><i class="fab fa-github"></i> <a href="https://github.com/KonstantinLitvin" target="_blank">KonstantinLitvin</a></li>
-                    <li><i class="fab fa-telegram-plane"></i> <a href="https://t.me/kostya_li" target="_blank">kostya_li</a></li>
-                    <li><i class="fas fa-globe"></i> <a href="konstantinlitvin.github.io" target="_blank">konstantinlitvin.github.io</a></li>
-                    <li><i class="fas fa-map-marker-alt"></i> Удаленно, Релокация (СПб, Москва)</li>
-                </ul>
-                <hr>
-                <h3>Навыки</h3>
+
+
+<div class="resume">
+    <aside class="sidebar">
+        <header class="identity">
+            <h1 class="name">Константин Литвин</h1>
+            <p class="headline">Python Разработчик</p>
+        </header>
+
+        <section class="sidebar-section">
+            <h2 class="section-title">Контакты</h2>
+            <ul class="contact-list">
                 
-                <h4>Программирование</h4>
-                <div class="skills-list">
+                <li>
+                    <i class="icon fas fa-envelope" aria-hidden="true"></i>
                     
-                        <span class="skill-tag">Python</span>
+                    <a href="mailto:konstantinlitvin@pm.me">konstantinlitvin@pm.me</a>
                     
-                        <span class="skill-tag">Flask</span>
-                    
-                        <span class="skill-tag">websockets</span>
-                    
-                        <span class="skill-tag">asyncio</span>
-                    
-                        <span class="skill-tag">aiohttp</span>
-                    
-                        <span class="skill-tag">Cython</span>
-                    
-                </div>
+                </li>
                 
-                <h4>Инженерия данных</h4>
-                <div class="skills-list">
+                <li>
+                    <i class="icon fas fa-phone" aria-hidden="true"></i>
                     
-                        <span class="skill-tag">PostgreSQL</span>
+                    <a href="tel:+79111500475">(+7) 911-150-0475</a>
                     
-                        <span class="skill-tag">SQLite</span>
-                    
-                        <span class="skill-tag">pandas</span>
-                    
-                        <span class="skill-tag">ArcticDb</span>
-                    
-                </div>
+                </li>
                 
-                <h4>Наука о данных и визуализация</h4>
-                <div class="skills-list">
+                <li>
+                    <i class="icon fab fa-github" aria-hidden="true"></i>
                     
-                        <span class="skill-tag">Dash</span>
+                    <a href="https://github.com/KonstantinLitvin" target="_blank" rel="noopener">KonstantinLitvin</a>
                     
-                        <span class="skill-tag">matplotlib</span>
-                    
-                </div>
+                </li>
                 
-                <h4>Инструменты и инфраструктура</h4>
-                <div class="skills-list">
+                <li>
+                    <i class="icon fab fa-telegram-plane" aria-hidden="true"></i>
                     
-                        <span class="skill-tag">Git</span>
+                    <a href="https://t.me/kostya_li" target="_blank" rel="noopener">kostya_li</a>
                     
-                        <span class="skill-tag">Bash</span>
-                    
-                        <span class="skill-tag">Linux</span>
-                    
-                        <span class="skill-tag">Docker</span>
-                    
-                </div>
+                </li>
                 
-                <hr>
-                <h3>Языки</h3>
-                <ul>
+                <li>
+                    <i class="icon fas fa-globe" aria-hidden="true"></i>
                     
-                    <li>Русский (родной)</li>
+                    <a href="https://konstantinlitvin.github.io" target="_blank" rel="noopener">konstantinlitvin.github.io</a>
                     
-                    <li>Английский (B1)</li>
-                    
-                </ul>
-            </aside>
-            <main class="col-md-8 main-content">
-                <h2>Опыт Работы</h2>
+                </li>
                 
-                <div class="experience-entry">
-                    <h3>Python разработчик | Фриланс | 03/2022 - Настоящее время</h3>
+                <li>
+                    <i class="icon fas fa-map-marker-alt" aria-hidden="true"></i>
                     
+                    <span>Удаленно, Релокация (СПб, Москва)</span>
                     
+                </li>
+                
+            </ul>
+        </section>
+
+        <section class="sidebar-section">
+            <h2 class="section-title">Навыки</h2>
+            
+            <div class="skill-group">
+                <h3 class="skill-group-title">Программирование</h3>
+                
+<ul class="tags">
+    <li class="tag">Python</li><li class="tag">Flask</li><li class="tag">websockets</li><li class="tag">asyncio</li><li class="tag">aiohttp</li><li class="tag">Cython</li>
+</ul>
+
+            </div>
+            
+            <div class="skill-group">
+                <h3 class="skill-group-title">Инженерия данных</h3>
+                
+<ul class="tags">
+    <li class="tag">PostgreSQL</li><li class="tag">SQLite</li><li class="tag">pandas</li><li class="tag">ArcticDb</li>
+</ul>
+
+            </div>
+            
+            <div class="skill-group">
+                <h3 class="skill-group-title">Наука о данных и визуализация</h3>
+                
+<ul class="tags">
+    <li class="tag">Dash</li><li class="tag">matplotlib</li>
+</ul>
+
+            </div>
+            
+            <div class="skill-group">
+                <h3 class="skill-group-title">Инструменты и инфраструктура</h3>
+                
+<ul class="tags">
+    <li class="tag">Git</li><li class="tag">Bash</li><li class="tag">Linux</li><li class="tag">Docker</li>
+</ul>
+
+            </div>
+            
+        </section>
+
+        <section class="sidebar-section">
+            <h2 class="section-title">Языки</h2>
+            <ul class="plain-list">
+                
+                <li>Русский (родной)</li>
+                
+                <li>Английский (B1)</li>
+                
+            </ul>
+        </section>
+    </aside>
+
+    <main class="main">
+        <section class="main-section">
+            <h2 class="section-title">Опыт Работы</h2>
+            
+            <article class="entry">
+                <header class="entry-header">
+    <h3 class="entry-title">Python разработчик</h3>
+    <span class="entry-date">03/2022 - Настоящее время</span>
+    <p class="entry-meta">Фриланс</p>
+</header>
+                
+                
+                
+                <ul class="subentries">
                     
-                    <ul class="experience-projects">
-                        
-                        <li>
-                            <strong>Программа для работы с документами кадастрового реестра</strong>
-                            <div class="description"><p>Разработал программу с графическим интерфейсом для автоматизированной обработки XML-документов различной структуры и построения многослойной карты территорий с управлением видимостью слоев.</p>
+                    <li class="subentry">
+                        <h4 class="subentry-title">Программа для работы с документами кадастрового реестра</h4>
+                        <div class="description"><p>Разработал программу с графическим интерфейсом для автоматизированной обработки XML-документов различной структуры и построения многослойной карты территорий с управлением видимостью слоев.</p>
 </div>
-                            
-                            <div class="tech-stack">
-                                
-                                    <span class="tech-tag">OOP</span>
-                                
-                                    <span class="tech-tag">MVC</span>
-                                
-                                    <span class="tech-tag">XML</span>
-                                
-                                    <span class="tech-tag">GUI</span>
-                                
-                                    <span class="tech-tag">pandas</span>
-                                
-                                    <span class="tech-tag">matplotlib</span>
-                                
-                                    <span class="tech-tag">ttkwidgets</span>
-                                
-                                    <span class="tech-tag">pyinstaller</span>
-                                
-                            </div>
-                            
-                        </li>
                         
-                        <li>
-                            <strong>Bic</strong>
-                            <div class="description"><p>Разработал сервис для ежедневного получения данных из API mpstats, реализовав запросы к API, обработку данных и ошибок, с последующей интеграцией с базой данных PostgreSQL.</p>
+<ul class="tags">
+    <li class="tag">OOP</li><li class="tag">MVC</li><li class="tag">XML</li><li class="tag">GUI</li><li class="tag">pandas</li><li class="tag">matplotlib</li><li class="tag">ttkwidgets</li><li class="tag">pyinstaller</li>
+</ul>
+
+                    </li>
+                    
+                    <li class="subentry">
+                        <h4 class="subentry-title">Bic</h4>
+                        <div class="description"><p>Разработал сервис для ежедневного получения данных из API mpstats, реализовав запросы к API, обработку данных и ошибок, с последующей интеграцией с базой данных PostgreSQL.</p>
 </div>
-                            
-                            <div class="tech-stack">
-                                
-                                    <span class="tech-tag">pandas</span>
-                                
-                                    <span class="tech-tag">PostgreSQL</span>
-                                
-                                    <span class="tech-tag">mpstats api</span>
-                                
-                            </div>
-                            
-                        </li>
                         
-                        <li>
-                            <strong>Расчет оптимального маршрута доставки</strong>
-                            <div class="description"><ul>
+<ul class="tags">
+    <li class="tag">pandas</li><li class="tag">PostgreSQL</li><li class="tag">mpstats api</li>
+</ul>
+
+                    </li>
+                    
+                    <li class="subentry">
+                        <h4 class="subentry-title">Расчет оптимального маршрута доставки</h4>
+                        <div class="description"><ul>
 <li>Разработал MVC приложение для поиска оптимального пути курьера. Задача включала:</li>
 <li>Обработку документов с данными о торговых точках в Москве</li>
 <li>Построение карты с оптимальным маршрутом</li>
 </ul>
 </div>
-                            
-                            <div class="tech-stack">
-                                
-                                    <span class="tech-tag">pandas</span>
-                                
-                                    <span class="tech-tag">tkinter</span>
-                                
-                                    <span class="tech-tag">geopy</span>
-                                
-                                    <span class="tech-tag">pyinstaller</span>
-                                
-                            </div>
-                            
-                        </li>
                         
-                    </ul>
+<ul class="tags">
+    <li class="tag">pandas</li><li class="tag">tkinter</li><li class="tag">geopy</li><li class="tag">pyinstaller</li>
+</ul>
+
+                    </li>
                     
-                </div>
+                </ul>
                 
-                <div class="experience-entry">
-                    <h3>Python разработчик | Фриланс | Upwork | 11/2019 - 10/2022</h3>
-                    
-                    <div class="description"><p>Выполнил около 10 проектов в качестве Python-разработчика, специализируясь на финансовых приложениях.</p>
+            </article>
+            
+            <article class="entry">
+                <header class="entry-header">
+    <h3 class="entry-title">Python разработчик</h3>
+    <span class="entry-date">11/2019 - 10/2022</span>
+    <p class="entry-meta">Фриланс | Upwork</p>
+</header>
+                <div class="description"><p>Выполнил около 10 проектов в качестве Python-разработчика, специализируясь на финансовых приложениях.</p>
 </div>
+                
+                
+                <ul class="subentries">
                     
-                    
-                    
-                    <ul class="experience-projects">
-                        
-                        <li>
-                            <strong>Обнаружение аномалий торгового объема.</strong>
-                            <div class="description"><ul>
+                    <li class="subentry">
+                        <h4 class="subentry-title">Обнаружение аномалий торгового объема.</h4>
+                        <div class="description"><ul>
 <li>Разработал Twitter сервис для обнаружения аномалий торгового объема в реальном времени, сервис включал:  </li>
 <li>Систему наблюдения, основанную на наискорейшем определении изменения режима (изменениях статистических свойств) книги ордеров и истории торгов.</li>
 </ul>
 </div>
-                            
-                            <div class="tech-stack">
-                                
-                                    <span class="tech-tag">Websockets</span>
-                                
-                                    <span class="tech-tag">pandas</span>
-                                
-                                    <span class="tech-tag">asyncio</span>
-                                
-                                    <span class="tech-tag">SQLite</span>
-                                
-                                    <span class="tech-tag">twitter api</span>
-                                
-                            </div>
-                            
-                        </li>
                         
-                        <li>
-                            <strong>Протокол Opium</strong>
-                            <div class="description"><ul>
+<ul class="tags">
+    <li class="tag">Websockets</li><li class="tag">pandas</li><li class="tag">asyncio</li><li class="tag">SQLite</li><li class="tag">twitter api</li>
+</ul>
+
+                    </li>
+                    
+                    <li class="subentry">
+                        <h4 class="subentry-title">Протокол Opium</h4>
+                        <div class="description"><ul>
 <li>Участвовал в разработке коннектора Hummingbot фреймворка для Opium protocol. Обязанности включали: </li>
 <li>Реализацию и отладку коннектора.</li>
 <li>Тестирование Avellaneda Market Making алгоритма на Opium Exchange c использованием разработанного коннектора.</li>
 </ul>
 </div>
-                            
-                            <div class="tech-stack">
-                                
-                                    <span class="tech-tag">asyncio</span>
-                                
-                                    <span class="tech-tag">Cython</span>
-                                
-                                    <span class="tech-tag">aiohttp</span>
-                                
-                            </div>
-                            
-                        </li>
                         
-                        <li>
-                            <strong>Q21 Capital (Order execution and management system)</strong>
-                            <div class="description"><ul>
+<ul class="tags">
+    <li class="tag">asyncio</li><li class="tag">Cython</li><li class="tag">aiohttp</li>
+</ul>
+
+                    </li>
+                    
+                    <li class="subentry">
+                        <h4 class="subentry-title">Q21 Capital (Order execution and management system)</h4>
+                        <div class="description"><ul>
 <li>Разработал надежную систему исполнения и управления ордерами на двух биржах</li>
 <li>Данная система использовалась для работы с арбитражными стратегиями</li>
 <li>Для оптимальной работы в решении использовался жадный алгоритм</li>
 </ul>
 </div>
-                            
-                            <div class="tech-stack">
-                                
-                                    <span class="tech-tag">aiohttp</span>
-                                
-                                    <span class="tech-tag">AWS (lambda</span>
-                                
-                                    <span class="tech-tag">EC2</span>
-                                
-                                    <span class="tech-tag">ECR</span>
-                                
-                                    <span class="tech-tag">DynamoDb)</span>
-                                
-                                    <span class="tech-tag">Docker</span>
-                                
-                            </div>
-                            
-                        </li>
                         
-                        <li>
-                            <strong>Дополнительные проекты</strong>
-                            <div class="description"><p>В рамках различных других небольших проектов я приобрел навыки и опыт в следующих инструментах и технологиях.</p>
+<ul class="tags">
+    <li class="tag">aiohttp</li><li class="tag">AWS (lambda</li><li class="tag">EC2</li><li class="tag">ECR</li><li class="tag">DynamoDb)</li><li class="tag">Docker</li>
+</ul>
+
+                    </li>
+                    
+                    <li class="subentry">
+                        <h4 class="subentry-title">Дополнительные проекты</h4>
+                        <div class="description"><p>В рамках различных других небольших проектов я приобрел навыки и опыт в следующих инструментах и технологиях.</p>
 </div>
-                            
-                            <div class="tech-stack">
-                                
-                                    <span class="tech-tag">pandas</span>
-                                
-                                    <span class="tech-tag">pytest</span>
-                                
-                                    <span class="tech-tag">matplotlib</span>
-                                
-                                    <span class="tech-tag">flask</span>
-                                
-                                    <span class="tech-tag">ArcticDb</span>
-                                
-                                    <span class="tech-tag">SQLite</span>
-                                
-                                    <span class="tech-tag">backtrader</span>
-                                
-                                    <span class="tech-tag">Dash</span>
-                                
-                                    <span class="tech-tag">TradingView pinescript</span>
-                                
-                            </div>
-                            
-                        </li>
                         
-                    </ul>
+<ul class="tags">
+    <li class="tag">pandas</li><li class="tag">pytest</li><li class="tag">matplotlib</li><li class="tag">flask</li><li class="tag">ArcticDb</li><li class="tag">SQLite</li><li class="tag">backtrader</li><li class="tag">Dash</li><li class="tag">TradingView pinescript</li>
+</ul>
+
+                    </li>
                     
-                </div>
+                </ul>
                 
-                <div class="experience-entry">
-                    <h3>Инженер-программист | Planemo Capital | 01/2018 - 10/2019</h3>
-                    
-                    <div class="description"><ul>
+            </article>
+            
+            <article class="entry">
+                <header class="entry-header">
+    <h3 class="entry-title">Инженер-программист</h3>
+    <span class="entry-date">01/2018 - 10/2019</span>
+    <p class="entry-meta">Planemo Capital</p>
+</header>
+                <div class="description"><ul>
 <li>Участвовал в разработке автоматизированной торговой системы в качестве главного разработчика, обязанности включали отладку и разработку  стратегий (mean-reversal и trend following) на основе межбиржевого арбитража и распознавания паттернов.</li>
 <li>Разработка системы исполнения ордеров </li>
 <li>Создание и применение модели для управления риском через предсказание волатильности (GARCH модели). </li>
@@ -305,57 +282,39 @@
 <li>Бэктестинг и выбор оптимальных торговых стратегий (методы Монте-Карло).</li>
 </ul>
 </div>
-                    
-                    
-                    <div class="tech-stack">
-                        
-                            <span class="tech-tag">python</span>
-                        
-                            <span class="tech-tag">talib</span>
-                        
-                            <span class="tech-tag">matplotlib</span>
-                        
-                            <span class="tech-tag">pandas</span>
-                        
-                            <span class="tech-tag">scikit-learn</span>
-                        
-                    </div>
-                    
-                    
-                </div>
                 
-                <div class="experience-entry">
-                    <h3>C# Разработчик | Проектная работа | 11/2013 - 02/2014</h3>
-                    
-                    <div class="description"><ul>
+<ul class="tags">
+    <li class="tag">python</li><li class="tag">talib</li><li class="tag">matplotlib</li><li class="tag">pandas</li><li class="tag">scikit-learn</li>
+</ul>
+
+                
+            </article>
+            
+            <article class="entry">
+                <header class="entry-header">
+    <h3 class="entry-title">C# Разработчик</h3>
+    <span class="entry-date">11/2013 - 02/2014</span>
+    <p class="entry-meta">Проектная работа</p>
+</header>
+                <div class="description"><ul>
 <li>Совместная работа с исследователем с факультета измерительной и биотехнической информации. Разработка онлайн-опросника для оценки качества жизни пациентов. Расчёт прогноза прогрессирования заболеваний.</li>
 </ul>
 </div>
-                    
-                    
-                    <div class="tech-stack">
-                        
-                            <span class="tech-tag">R (ANOVA)</span>
-                        
-                            <span class="tech-tag">Entity Framework</span>
-                        
-                            <span class="tech-tag">MySQL</span>
-                        
-                            <span class="tech-tag">ASP.NET</span>
-                        
-                            <span class="tech-tag">HTML</span>
-                        
-                            <span class="tech-tag">CSS</span>
-                        
-                    </div>
-                    
-                    
-                </div>
                 
-                <div class="experience-entry">
-                    <h3>Инженер-программист | ООО "Всеволожский завод алюминиевых сплавов" | 11/2012 - 10/2017</h3>
-                    
-                    <div class="description"><ul>
+<ul class="tags">
+    <li class="tag">R (ANOVA)</li><li class="tag">Entity Framework</li><li class="tag">MySQL</li><li class="tag">ASP.NET</li><li class="tag">HTML</li><li class="tag">CSS</li>
+</ul>
+
+                
+            </article>
+            
+            <article class="entry">
+                <header class="entry-header">
+    <h3 class="entry-title">Инженер-программист</h3>
+    <span class="entry-date">11/2012 - 10/2017</span>
+    <p class="entry-meta">ООО "Всеволожский завод алюминиевых сплавов"</p>
+</header>
+                <div class="description"><ul>
 <li>Участвовал в разработке рентгенофлуоресцентного сепаратора для сортировки металлолома и руды. Обязанности включали:
 <ul>
 <li>Проектирование архитектуры программного обеспечения и участие в разработке и отладке hardware.</li>
@@ -364,155 +323,148 @@
 </ul></li>
 </ul>
 </div>
-                    
-                    
-                    <div class="tech-stack">
-                        
-                            <span class="tech-tag">AVR C</span>
-                        
-                            <span class="tech-tag">embedded</span>
-                        
-                            <span class="tech-tag">OOP</span>
-                        
-                            <span class="tech-tag">.NET</span>
-                        
-                    </div>
-                    
-                    
-                </div>
                 
-                <div class="experience-entry">
-                    <h3>Стажировки</h3>
+<ul class="tags">
+    <li class="tag">AVR C</li><li class="tag">embedded</li><li class="tag">OOP</li><li class="tag">.NET</li>
+</ul>
+
+                
+            </article>
+            
+            <article class="entry">
+                <header class="entry-header">
+    <h3 class="entry-title">Стажировки</h3>
+    
+    
+</header>
+                
+                
+                
+                <ul class="subentries">
                     
-                    
-                    
-                    <ul class="experience-projects">
-                        
-                        <li>
-                            <strong>СПбГЭТУ "ЛЭТИ" (ФЭЛ) | 05/2012 - 07/2012</strong>
-                            <div class="description"><p>Участвовал в разработке стоматологического 3D-сканера, которая включала изучение системы машинного зрения и расчет расстояний с помощью камер.</p>
+                    <li class="subentry">
+                        <h4 class="subentry-title">СПбГЭТУ "ЛЭТИ" (ФЭЛ) | 05/2012 - 07/2012</h4>
+                        <div class="description"><p>Участвовал в разработке стоматологического 3D-сканера, которая включала изучение системы машинного зрения и расчет расстояний с помощью камер.</p>
 </div>
-                            
-                            <div class="tech-stack">
-                                
-                                    <span class="tech-tag">C++</span>
-                                
-                                    <span class="tech-tag">OpenCV</span>
-                                
-                            </div>
-                            
-                        </li>
                         
-                        <li>
-                            <strong>Senergys LTD | 01/2011 - 06/2011</strong>
-                            <div class="description"><ul>
+<ul class="tags">
+    <li class="tag">C++</li><li class="tag">OpenCV</li>
+</ul>
+
+                    </li>
+                    
+                    <li class="subentry">
+                        <h4 class="subentry-title">Senergys LTD | 01/2011 - 06/2011</h4>
+                        <div class="description"><ul>
 <li>Разработал электронную систему хронометража для собачьих бегов, используя микроконтроллер и инфракрасные детекторы.</li>
 <li>Прототипирование и разработка электронной схемы.</li>
 <li>Программирование микроконтроллера Atmel (Ассемблере, Cи).</li>
 </ul>
 </div>
-                            
-                            <div class="tech-stack">
-                                
-                                    <span class="tech-tag">Assembler</span>
-                                
-                                    <span class="tech-tag">C</span>
-                                
-                            </div>
-                            
-                        </li>
                         
-                        <li>
-                            <strong>Senergys LTD | 05/2010 - 09/2010</strong>
-                            <div class="description"><p>Участвовал в программировании и отладке системы охлаждения технологической установки с использованием панели человеко-машинного интерфейса и ПЛК.</p>
-</div>
-                            
-                            <div class="tech-stack">
-                                
-                                    <span class="tech-tag">PLC</span>
-                                
-                                    <span class="tech-tag">HMI</span>
-                                
-                            </div>
-                            
-                        </li>
-                        
-                    </ul>
-                    
-                </div>
-                
+<ul class="tags">
+    <li class="tag">Assembler</li><li class="tag">C</li>
+</ul>
 
-                <h2>Образование</h2>
+                    </li>
+                    
+                    <li class="subentry">
+                        <h4 class="subentry-title">Senergys LTD | 05/2010 - 09/2010</h4>
+                        <div class="description"><p>Участвовал в программировании и отладке системы охлаждения технологической установки с использованием панели человеко-машинного интерфейса и ПЛК.</p>
+</div>
+                        
+<ul class="tags">
+    <li class="tag">PLC</li><li class="tag">HMI</li>
+</ul>
+
+                    </li>
+                    
+                </ul>
                 
-                <div class="education-entry">
-                    <h3>Санкт-Петербургский Академический Университет | 09/2015 - 07/2016</h3>
-                    <div class="description"><ul>
+            </article>
+            
+        </section>
+
+        <section class="main-section">
+            <h2 class="section-title">Образование</h2>
+            
+            <article class="entry">
+                <header class="entry-header">
+    <h3 class="entry-title">Санкт-Петербургский Академический Университет</h3>
+    <span class="entry-date">09/2015 - 07/2016</span>
+    
+</header>
+                <div class="description"><ul>
 <li>Программа переподготовки по информационным технологиям.</li>
 </ul>
 </div>
-                </div>
-                
-                <div class="education-entry">
-                    <h3>Санкт-Петербургский Государственный Электротехнический Университет "ЛЭТИ" | 09/2011 - 06/2013</h3>
-                    <div class="description"><ul>
+            </article>
+            
+            <article class="entry">
+                <header class="entry-header">
+    <h3 class="entry-title">Санкт-Петербургский Государственный Электротехнический Университет "ЛЭТИ"</h3>
+    <span class="entry-date">09/2011 - 06/2013</span>
+    
+</header>
+                <div class="description"><ul>
 <li>Магистр электроники и наноэлектроники (СВЧ и телекоммуникационная электроника).</li>
 <li>Тема диссертации: Разработка систем диспетчерского управления и сбора данных для быстросортировочных машин.</li>
 </ul>
 </div>
-                </div>
-                
-                <div class="education-entry">
-                    <h3>Санкт-Петербургский Государственный Электротехнический Университет "ЛЭТИ" | 09/2007 - 06/2011</h3>
-                    <div class="description"><ul>
+            </article>
+            
+            <article class="entry">
+                <header class="entry-header">
+    <h3 class="entry-title">Санкт-Петербургский Государственный Электротехнический Университет "ЛЭТИ"</h3>
+    <span class="entry-date">09/2007 - 06/2011</span>
+    
+</header>
+                <div class="description"><ul>
 <li>Бакалавр инженерии и технологий (Электроника и микроэлектроника).</li>
 </ul>
 </div>
-                </div>
-                
+            </article>
+            
+        </section>
 
-                <h2>Проекты</h2>
-                
-                <div class="project-entry">
-                    <h3>Backend разработчик | Хакатон Сочи «Цифровой прорыв» | 11/10/2023 - 15/10/2023</h3>
-                    
-                    <div class="description"><p>Кейс: Влияние городской инфраструктуры на здоровье.</p>
+        <section class="main-section">
+            <h2 class="section-title">Проекты</h2>
+            
+            <article class="entry">
+                <header class="entry-header">
+    <h3 class="entry-title">Backend разработчик</h3>
+    <span class="entry-date">11/10/2023 - 15/10/2023</span>
+    <p class="entry-meta">Хакатон Сочи «Цифровой прорыв»</p>
+</header>
+                <div class="description"><p>Кейс: Влияние городской инфраструктуры на здоровье.</p>
 </div>
-                    
-                    
-                    <div class="tech-stack">
-                        
-                            <span class="tech-tag">Flask</span>
-                        
-                            <span class="tech-tag">pandas</span>
-                        
-                    </div>
-                    
-                </div>
                 
-                <div class="project-entry">
-                    <h3>Backend разработчик | Хакатон Пермь «Цифровой прорыв» | 27/10/2023 - 29/10/2023</h3>
-                    
-                    <div class="description"><p>Кейс: Создание сервиса безопасности продукта.</p>
+<ul class="tags">
+    <li class="tag">Flask</li><li class="tag">pandas</li>
+</ul>
+
+            </article>
+            
+            <article class="entry">
+                <header class="entry-header">
+    <h3 class="entry-title">Backend разработчик</h3>
+    <span class="entry-date">27/10/2023 - 29/10/2023</span>
+    <p class="entry-meta">Хакатон Пермь «Цифровой прорыв»</p>
+</header>
+                <div class="description"><p>Кейс: Создание сервиса безопасности продукта.</p>
 </div>
-                    
-                    
-                    <div class="tech-stack">
-                        
-                            <span class="tech-tag">Pandas</span>
-                        
-                            <span class="tech-tag">nlp</span>
-                        
-                            <span class="tech-tag">sklearn</span>
-                        
-                            <span class="tech-tag">huggingface models</span>
-                        
-                    </div>
-                    
-                </div>
                 
-            </main>
-        </div>
+<ul class="tags">
+    <li class="tag">Pandas</li><li class="tag">nlp</li><li class="tag">sklearn</li><li class="tag">huggingface models</li>
+</ul>
+
+            </article>
+            
+        </section>
+    </main>
+</div>
+
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
 </body>
 </html>
