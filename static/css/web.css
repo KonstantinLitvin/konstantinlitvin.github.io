@@ -82,17 +82,13 @@ a:hover {
 }
 
 .sidebar {
-    padding: var(--space-8);
+    padding: var(--space-8) clamp(1rem, 5vw - 2rem, 2rem);
     background: var(--color-surface-alt);
     border-right: 1px solid var(--color-border);
 }
 
 .main {
     padding: var(--space-8) var(--space-8) var(--space-8) calc(var(--space-8) + var(--space-2));
-}
-
-.name {
-    font-size: clamp(var(--step-3), 1.4rem + 1.2vw, var(--step-4));
 }
 
 .identity,
@@ -164,7 +160,7 @@ a:hover {
     }
 }
 
-/* ---- Small screens (<= 768px): prioritize Experience above Skills/Languages ---- */
+/* ---- Small screens (<= 768px): stack columns, compact sidebar ---- */
 
 @media (max-width: 48rem) {
     .page {
@@ -181,61 +177,86 @@ a:hover {
     }
 
     .sidebar {
-        display: contents;
-    }
-
-    .identity {
-        order: 1;
-        margin-bottom: 0;
-        padding: var(--space-4) var(--space-4) var(--space-3);
-        background: var(--color-surface-alt);
-    }
-
-    .sidebar-contact {
-        order: 2;
-        margin-bottom: 0;
-        padding: 0 var(--space-4) var(--space-4);
-        background: var(--color-surface-alt);
+        border-right: 0;
         border-bottom: 1px solid var(--color-border);
     }
 
-    .sidebar-contact .section-title {
-        margin-bottom: var(--space-2);
-    }
-
-    .contact-list {
-        display: flex;
-        flex-wrap: wrap;
-        gap: var(--space-1) var(--space-4);
-        font-size: var(--step--1);
-    }
-
-    .contact-list li {
-        margin-bottom: 0;
-        overflow-wrap: break-word;
-    }
-
+    .sidebar,
     .main {
-        order: 3;
         padding: var(--space-4);
+    }
+
+    .identity,
+    .sidebar-section {
+        margin-bottom: var(--space-4);
+    }
+
+    .sidebar-section .section-title {
+        margin-bottom: var(--space-2);
     }
 
     .main-section {
         margin-bottom: var(--space-6);
     }
 
-    .sidebar-skills {
-        order: 4;
+    /* Larger touch targets for stacked mobile contact links. */
+    .contact-list li {
+        align-items: center;
+        min-height: 2.25rem;
         margin-bottom: 0;
-        padding: var(--space-4) var(--space-4) var(--space-3);
-        background: var(--color-surface-alt);
-        border-top: 1px solid var(--color-border);
     }
 
-    .sidebar-languages {
-        order: 5;
+    .contact-list .icon {
+        transform: none;
+    }
+
+    .contact-list a {
+        padding: 0.35rem 0;
+    }
+
+    /* Compact inline skills & languages on mobile so Work Experience starts higher. */
+    .sidebar-skills .skill-group + .skill-group {
+        margin-top: var(--space-1);
+    }
+
+    .sidebar-skills .skill-group-title {
+        display: inline;
+        font-size: var(--step--1);
+        font-weight: 700;
+    }
+
+    .sidebar-skills .skill-group-title::after {
+        content: ": ";
+    }
+
+    .sidebar-skills .tags {
+        display: inline;
+        margin-top: 0;
+    }
+
+    .sidebar-skills .tag {
+        display: inline;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        background: none;
+        color: var(--color-text);
+    }
+
+    .sidebar-skills .tag:not(:last-child)::after {
+        content: ", ";
+    }
+
+    .sidebar-languages .plain-list {
+        font-size: var(--step--1);
+    }
+
+    .sidebar-languages .plain-list li {
+        display: inline;
         margin-bottom: 0;
-        padding: var(--space-3) var(--space-4) var(--space-4);
-        background: var(--color-surface-alt);
+    }
+
+    .sidebar-languages .plain-list li:not(:last-child)::after {
+        content: ", ";
     }
 }

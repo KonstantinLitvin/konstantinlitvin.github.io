@@ -6,7 +6,7 @@
 
 @page {
     size: A4;
-    margin: 10mm 13mm 12mm;
+    margin: 9mm 13mm 11mm;
 
     @bottom-left {
         content: string(doc-name) " — " string(doc-title);
@@ -35,7 +35,7 @@ html {
 
 body {
     background: none;
-    line-height: 1.38;
+    line-height: 1.35;
 }
 
 /* Web-only chrome. Inline SVG icons stay visible for scannable PDF contacts. */
@@ -85,7 +85,7 @@ a {
 
 .sidebar-section,
 .main-section {
-    margin-bottom: 0.78rem;
+    margin-bottom: 0.68rem;
 }
 
 .section-title {
@@ -170,7 +170,7 @@ a {
 /* ---- Entries ---- */
 
 .entry + .entry {
-    margin-top: 0.7rem;
+    margin-top: 0.6rem;
 }
 
 .entry-title {
@@ -201,7 +201,7 @@ a {
 }
 
 .subentry + .subentry {
-    margin-top: 0.38rem;
+    margin-top: 0.32rem;
 }
 
 .subentry-title {
