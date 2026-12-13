@@ -34,7 +34,11 @@ a:hover {
 }
 
 .site-nav a {
-    padding: var(--space-1) var(--space-3);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.625rem;
+    padding: 0 var(--space-4);
     border: 1px solid var(--color-border);
     border-radius: var(--radius);
     background: var(--color-surface);
@@ -106,17 +110,69 @@ a:hover {
 }
 
 /* Tags on the grey sidebar read better as outlined chips. */
+.sidebar .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-2);
+}
+
 .sidebar .tag {
+    padding: 0.125rem var(--space-2);
+    border-radius: var(--radius);
     background: var(--color-surface);
     color: var(--color-text);
     border: 1px solid var(--color-border);
 }
 
-/* ---- Small screens: stack columns, tighten spacing ---- */
+/* Understated middot-separated technology lists in the main column. */
+.main .tag:not(:last-child)::after {
+    content: " · ";
+}
+
+/* Clearer visual separation between employers vs nested projects. */
+.main .entry + .entry {
+    margin-top: var(--space-6);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--color-border);
+}
+
+.subentry-title {
+    font-weight: 500;
+}
+
+/* ---- Tablet (769px–1024px): tighter padding, roomier sidebar for contacts ---- */
+
+@media (max-width: 64rem) {
+    .page {
+        padding: var(--space-4) var(--space-3) var(--space-6);
+    }
+
+    .resume {
+        grid-template-columns: minmax(17rem, 1fr) 2.2fr;
+    }
+
+    .sidebar {
+        padding: var(--space-6) var(--space-4);
+    }
+
+    .main {
+        padding: var(--space-6);
+    }
+
+    .contact-list {
+        font-size: var(--step--1);
+    }
+}
+
+/* ---- Small screens (<= 768px): prioritize Experience above Skills/Languages ---- */
 
 @media (max-width: 48rem) {
     .page {
         padding: var(--space-3) var(--space-2) var(--space-6);
+    }
+
+    .site-nav {
+        margin-bottom: var(--space-3);
     }
 
     .resume {
@@ -125,18 +181,61 @@ a:hover {
     }
 
     .sidebar {
-        border-right: 0;
+        display: contents;
+    }
+
+    .identity {
+        order: 1;
+        margin-bottom: 0;
+        padding: var(--space-4) var(--space-4) var(--space-3);
+        background: var(--color-surface-alt);
+    }
+
+    .sidebar-contact {
+        order: 2;
+        margin-bottom: 0;
+        padding: 0 var(--space-4) var(--space-4);
+        background: var(--color-surface-alt);
         border-bottom: 1px solid var(--color-border);
     }
 
-    .sidebar,
-    .main {
-        padding: var(--space-6) var(--space-4);
+    .sidebar-contact .section-title {
+        margin-bottom: var(--space-2);
     }
 
-    .identity,
-    .sidebar-section,
+    .contact-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-1) var(--space-4);
+        font-size: var(--step--1);
+    }
+
+    .contact-list li {
+        margin-bottom: 0;
+        overflow-wrap: break-word;
+    }
+
+    .main {
+        order: 3;
+        padding: var(--space-4);
+    }
+
     .main-section {
         margin-bottom: var(--space-6);
+    }
+
+    .sidebar-skills {
+        order: 4;
+        margin-bottom: 0;
+        padding: var(--space-4) var(--space-4) var(--space-3);
+        background: var(--color-surface-alt);
+        border-top: 1px solid var(--color-border);
+    }
+
+    .sidebar-languages {
+        order: 5;
+        margin-bottom: 0;
+        padding: var(--space-3) var(--space-4) var(--space-4);
+        background: var(--color-surface-alt);
     }
 }

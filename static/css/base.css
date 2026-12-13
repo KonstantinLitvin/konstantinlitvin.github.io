@@ -57,8 +57,6 @@
     --color-surface: #ffffff;
     --color-surface-alt: #f3f5f8;
     --color-page: #e8ecf1;
-    --color-tag-bg: #e8effc;
-    --color-tag-text: #1e3a8a;
 
     --radius: 6px;
 }
@@ -159,18 +157,13 @@ a {
 /* ---- Tags ---- */
 
 .tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-1) var(--space-2);
     margin-top: var(--space-2);
+    color: var(--color-muted);
+    font-size: var(--step--1);
 }
 
 .tag {
-    padding: 0.125rem var(--space-2);
-    border-radius: var(--radius);
-    background: var(--color-tag-bg);
-    color: var(--color-tag-text);
-    font-size: var(--step--1);
+    display: inline;
 }
 
 /* ---- Entries ---- */
