@@ -43,7 +43,7 @@
 
     const onVisibilityChange = () => {
         if (document.visibilityState === "hidden") {
-            for (const el of [...timers.keys()]) cancelTimer(el);
+            for (const el of timers.keys()) cancelTimer(el);
         } else {
             for (const el of visible) startTimer(el);
         }
